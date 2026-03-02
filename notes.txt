@@ -1,2 +1,0 @@
-Python — крутой язык.
-Я учу Playwright.
